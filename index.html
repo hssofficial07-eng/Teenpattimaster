@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teen Patti Master — Play & Win Unlimited Cash!</title>
+
+    <!-- Google Fonts: Cinzel for royal casino headings, Inter for crisp UI text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        royal: ['Cinzel', 'serif'],
+                    },
+                    colors: {
+                        burgundy: '#1a040c',
+                        royalMaroon: '#2d0816',
+                        midnightPurple: '#150826',
+                        goldLight: '#fde047',
+                        goldMid: '#f59e0b',
+                        goldDark: '#b45309',
+                        emeraldGlow: '#10b981',
+                    },
+                    boxShadow: {
+                        'gold-glow': '0 0 28px rgba(245, 158, 11, 0.45)',
+                        'emerald-glow': '0 0 28px rgba(16, 185, 129, 0.55)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS for Casino Shimmer, Marquee Ticker, and Card Glow -->
+    <style>
+        body {
+            background: radial-gradient(circle at top center, #320a1a 0%, #160512 45%, #0d030c 100%);
+            color: #fefce8;
+            overflow-x: hidden;
+        }
+
+        /* Metallic Gold Text Gradient */
+        .text-gold-gradient {
+            background: linear-gradient(180deg, #fff7cc 0%, #facc15 45%, #d97706 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Gold Border Card */
+        .gold-border-card {
+            background: linear-gradient(145deg, rgba(45, 8, 22, 0.92), rgba(21, 8, 38, 0.95));
+            border: 1px solid rgba(250, 204, 21, 0.32);
+        }
+        .gold-border-card:hover {
+            border-color: rgba(250, 204, 21, 0.75);
+        }
+
+        /* Animated Live Winner Ticker */
+        @keyframes tickerScroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .ticker-track {
+            display: flex;
+            width: max-content;
+            animation: tickerScroll 28s linear infinite;
+        }
+        .ticker-track:hover {
+            animation-play-state: paused;
+        }
+
+        /* Glowing Pulse CTA */
+        @keyframes emeraldPulse {
+            0%, 100% { box-shadow: 0 0 18px rgba(16, 185, 129, 0.55), 0 0 36px rgba(245, 158, 11, 0.25); }
+            50% { box-shadow: 0 0 32px rgba(16, 185, 129, 0.85), 0 0 54px rgba(250, 204, 21, 0.45); }
+        }
+        .btn-casino-cta {
+            animation: emeraldPulse 2.6s infinite ease-in-out;
+        }
+
+        /* Subtle Floating Animation */
+        @keyframes floatCard {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-8px); }
+        }
+        .animate-float {
+            animation: floatCard 4.5s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="font-sans antialiased selection:bg-amber-400/30 selection:text-amber-200 pb-20 md:pb-0">
+
+    <!-- Ambient Royal Glows -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div class="absolute -top-32 left-1/4 w-96 h-96 bg-amber-500/15 rounded-full blur-[130px]"></div>
+        <div class="absolute top-1/3 -right-32 w-96 h-96 bg-purple-700/20 rounded-full blur-[140px]"></div>
+        <div class="absolute bottom-0 left-0 w-96 h-96 bg-rose-700/15 rounded-full blur-[140px]"></div>
+    </div>
+
+    <!-- 1. LIVE WINNER TICKER BAR -->
+    <div class="relative z-40 bg-gradient-to-r from-[#240610] via-[#3a0b1d] to-[#240610] border-b border-amber-400/30 py-2 overflow-hidden">
+        <div class="ticker-track items-center gap-8 text-xs sm:text-sm font-medium text-amber-100">
+            <!-- Set 1 -->
+            <span class="flex items-center gap-2"><span class="text-emerald-400">🏆</span> <strong>Sayan</strong> won <span class="text-amber-300 font-bold">₹49,780</span> in Teen Patti</span>
+            <span class="text-amber-500/40">•</span>
+            <span class="flex items-center gap-2"><span class="text-emerald-400">🏆</span> <strong>Player_OFf7P</strong> won <span class="text-amber-300 font-bold">₹25,095</span> in Cricket Heroes</span>
+            <span class="text-amber-500/40">•</span>
+            <span class="flex items-center gap-2"><span class="text-emerald-400">🏆</span> <strong>Vikram_99</strong> won <span class="text-amber-300 font-bold">₹18,400</span> in Dragon vs Tiger</span>
+            <span class="text-amber-500/40">•</span>
+            <span class="flex items-center gap-2"><span class="text-emerald-400">🏆</span> <strong>Priya_S</strong> won <span class="text-amber-300 font-bold">₹32,650</span> in Fortune Gems</span>
+            <span class="text-amber-500/40">•</span>
+            <span class="flex items-center gap-2"><span class="text-emerald-400">🏆</span> <strong>Rahul_King</strong> won <span class="text-amber-300 font-bold">₹14,200</span> in Point Rummy</span>
+            <span class="text-amber-500/40">•</span>
+            <!-- Duplicate Set for Seamless Loop -->
+            <span class="flex items-center gap-2"><span class="text-emerald-400">🏆</span> <strong>Sayan</strong> won <span class="text-amber-300 font-bold">₹49,780</span> in Teen Patti</span>
+            <span class="text-amber-500/40">•</span>
+            <span class="flex items-center gap-2"><span class="text-emerald-400">🏆</span> <strong>Player_OFf7P</strong> won <span class="text-amber-300 font-bold">₹25,095</span> in Cricket Heroes</span>
+            <span class="text-amber-500/40">•</span>
+            <span class="flex items-center gap-2"><span class="text-emerald-400">🏆</span> <strong>Vikram_99</strong> won <span class="text-amber-300 font-bold">₹18,400</span> in Dragon vs Tiger</span>
+            <span class="text-amber-500/40">•</span>
+            <span class="flex items-center gap-2"><span class="text-emerald-400">🏆</span> <strong>Priya_S</strong> won <span class="text-amber-300 font-bold">₹32,650</span> in Fortune Gems</span>
+            <span class="text-amber-500/40">•</span>
+            <span class="flex items-center gap-2"><span class="text-emerald-400">🏆</span> <strong>Rahul_King</strong> won <span class="text-amber-300 font-bold">₹14,200</span> in Point Rummy</span>
+            <span class="text-amber-500/40">•</span>
+        </div>
+    </div>
+
+    <!-- 2. STICKY NAVBAR -->
+    <header class="sticky top-0 z-40 w-full backdrop-blur-xl bg-burgundy/85 border-b border-amber-400/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between py-3">
+                <!-- Brand Logo -->
+                <a href="#" class="flex items-center gap-2.5">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-300 via-amber-500 to-amber-700 p-[2px] shadow-gold-glow">
+                        <div class="w-full h-full bg-burgundy rounded-[10px] flex items-center justify-center text-amber-300 text-lg font-black">
+                            ♠
+                        </div>
+                    </div>
+                    <div>
+                        <span class="font-royal font-extrabold text-base sm:text-xl tracking-wide text-gold-gradient block leading-none" data-bind="gameTitle">
+                            Teen Patti Master
+                        </span>
+                        <span class="text-[10px] uppercase tracking-widest text-amber-300/80 font-semibold">Official Cash App</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav -->
+                <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-amber-100/80">
+                    <a href="#offers" class="hover:text-amber-300 transition-colors">Offers</a>
+                    <a href="#games" class="hover:text-amber-300 transition-colors">Popular Games</a>
+                    <a href="#how-to-play" class="hover:text-amber-300 transition-colors">How to Play</a>
+                    <a href="#features" class="hover:text-amber-300 transition-colors">Withdrawals</a>
+                </nav>
+
+                <!-- Right Controls: Customize Link + Download -->
+                <div class="flex items-center gap-2 sm:gap-3">
+                    <button id="openSetupBtn" type="button" title="Set your own download URL & offers"
+                        class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-amber-400/25 text-xs font-medium text-amber-200 transition-all cursor-pointer">
+                        <span>⚙️</span>
+                        <span class="hidden sm:inline">Customize Link</span>
+                    </button>
+
+                    <a href="https://www.earntp.com/m/4it7" target="_blank" rel="noopener noreferrer" data-download-trigger
+                        class="px-4 py-2 sm:px-5 sm:py-2.5 rounded-xl bg-gradient-to-r from-emerald-500 to-green-600 hover:brightness-110 text-white font-bold text-xs sm:text-sm tracking-wide shadow-emerald-glow transition-all cursor-pointer">
+                        <span data-bind="buttonText">Download Now</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="relative z-10">
+
+        <!-- 3. ROYAL HERO SECTION -->
+        <section class="pt-10 pb-16 lg:pt-16 lg:pb-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+                <!-- Left: Headline, Joining Fee ₹400 & Primary CTA -->
+                <div class="lg:col-span-7 text-center lg:text-left">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-400/15 border border-amber-400/40 text-amber-300 text-xs sm:text-sm font-bold tracking-wider uppercase mb-5">
+                        <span>👑</span> INDIA'S #1 REAL CASH CARD GAME
+                    </div>
+
+                    <h1 class="font-royal font-black text-4xl sm:text-5xl lg:text-6xl leading-tight mb-4">
+                        <span class="text-white block" data-bind="gameTitle">Teen Patti Master</span>
+                        <span class="text-gold-gradient block mt-1">Play & Win Unlimited Cash!</span>
+                    </h1>
+
+                    <p class="text-sm sm:text-base lg:text-lg text-amber-100/80 max-w-2xl mx-auto lg:mx-0 mb-6 leading-relaxed">
+                        Join lakhs of real players in Teen Patti, Dragon vs Tiger, Rummy & Slots. Instant UPI & Bank withdrawals 24/7.
+                    </p>
+
+                    <!-- Prominent Joining Fee Highlight Banner -->
+                    <div class="inline-flex flex-wrap items-center justify-center lg:justify-start gap-3 px-5 py-3 rounded-2xl bg-gradient-to-r from-amber-500/20 via-amber-400/10 to-purple-600/20 border border-amber-400/50 mb-7 shadow-gold-glow">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xl">🎟️</span>
+                            <span class="text-xs sm:text-sm uppercase tracking-wider text-amber-200 font-semibold">Joining Fee:</span>
+                            <span class="font-royal font-black text-2xl sm:text-3xl text-amber-300" data-bind="joiningFee">₹400</span>
+                        </div>
+                        <span class="hidden sm:inline text-amber-400/50">|</span>
+                        <span class="text-xs sm:text-sm font-semibold text-emerald-300">Unlock VIP Tables & Unlimited Cash Wins</span>
+                    </div>
+
+                    <!-- Primary Download CTA -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-7">
+                        <a href="https://www.earntp.com/m/4it7" target="_blank" rel="noopener noreferrer" data-download-trigger
+                            class="w-full sm:w-auto inline-flex items-center justify-center gap-3 px-8 py-4 sm:px-10 sm:py-5 rounded-2xl bg-gradient-to-r from-emerald-500 via-green-500 to-emerald-600 text-white font-extrabold text-lg sm:text-xl tracking-wide hover:scale-[1.02] active:scale-[0.98] transition-all btn-casino-cta border border-emerald-300/40 cursor-pointer">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+                            </svg>
+                            <span>DOWNLOAD NOW &amp; PLAY</span>
+                        </a>
+
+                        <div class="text-xs text-amber-200/80 flex flex-col items-center sm:items-start">
+                            <span class="font-bold text-white">Android APK • Official Version</span>
+                            <span>100% Safe • Fast Install • UPI Ready</span>
+                        </div>
+                    </div>
+
+                    <!-- Trust Strip -->
+                    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-4 border-t border-amber-400/15 text-xs sm:text-sm text-amber-100/90">
+                        <div class="flex items-center justify-center lg:justify-start gap-1.5">
+                            <span class="text-emerald-400">⚡</span> Instant UPI Payout
+                        </div>
+                        <div class="flex items-center justify-center lg:justify-start gap-1.5">
+                            <span class="text-amber-400">🎁</span> ₹660 Weekly Card
+                        </div>
+                        <div class="flex items-center justify-center lg:justify-start gap-1.5">
+                            <span class="text-pink-400">🤝</span> ₹1,500 / Friend
+                        </div>
+                        <div class="flex items-center justify-center lg:justify-start gap-1.5">
+                            <span class="text-sky-400">🛡️</span> 100% Verified App
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Royal Casino Showcase Card -->
+                <div class="lg:col-span-5">
+                    <div class="animate-float rounded-3xl p-[2px] bg-gradient-to-br from-amber-300 via-amber-500 to-purple-600 shadow-gold-glow">
+                        <div class="bg-gradient-to-b from-[#2b0716] to-[#120416] rounded-[22px] p-6 relative overflow-hidden">
+                            <!-- Live Players Pill -->
+                            <div class="flex items-center justify-between mb-5">
+                                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 text-xs font-bold">
+                                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                                    <span id="livePlayers">64,280</span> PLAYING NOW
+                                </span>
+                                <span class="text-xs font-bold text-amber-300">★ 4.9 RATING</span>
+                            </div>
+
+                            <!-- Custom Royal Playing Cards & Gold Coins SVG -->
+                            <div class="relative rounded-2xl bg-gradient-to-br from-[#3d0a1e] via-[#1c0519] to-[#12041c] border border-amber-400/30 p-6 flex flex-col items-center justify-center mb-5">
+                                <svg class="w-56 h-36" viewBox="0 0 260 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <!-- Left Ace of Clubs -->
+                                    <g transform="rotate(-14 75 95)">
+                                        <rect x="42" y="25" width="70" height="102" rx="10" fill="#ffffff" stroke="#f59e0b" stroke-width="2.5"/>
+                                        <text x="52" y="48" fill="#111827" font-size="18" font-weight="800" font-family="Inter">A</text>
+                                        <text x="67" y="90" fill="#111827" font-size="34">♣</text>
+                                    </g>
+                                    <!-- Right Ace of Diamonds -->
+                                    <g transform="rotate(14 185 95)">
+                                        <rect x="148" y="25" width="70" height="102" rx="10" fill="#ffffff" stroke="#f59e0b" stroke-width="2.5"/>
+                                        <text x="158" y="48" fill="#dc2626" font-size="18" font-weight="800" font-family="Inter">A</text>
+                                        <text x="172" y="90" fill="#dc2626" font-size="34">♦</text>
+                                    </g>
+                                    <!-- Center Ace of Spades -->
+                                    <g>
+                                        <rect x="95" y="14" width="74" height="108" rx="11" fill="#fffbeb" stroke="#facc15" stroke-width="3"/>
+                                        <text x="106" y="38" fill="#111827" font-size="20" font-weight="900" font-family="Inter">A</text>
+                                        <text x="118" y="84" fill="#111827" font-size="40">♠</text>
+                                    </g>
+                                    <!-- Gold Coins -->
+                                    <circle cx="40" cy="130" r="16" fill="#facc15" stroke="#b45309" stroke-width="3"/>
+                                    <text x="34" y="136" fill="#78350f" font-size="16" font-weight="900">₹</text>
+                                    <circle cx="222" cy="128" r="18" fill="#facc15" stroke="#b45309" stroke-width="3"/>
+                                    <text x="215" y="135" fill="#78350f" font-size="18" font-weight="900">₹</text>
+                                </svg>
+                                <div class="mt-2 text-center">
+                                    <div class="font-royal font-extrabold text-lg text-gold-gradient">LUCKY 3PATTI JACKPOT</div>
+                                    <div class="text-xs text-amber-200/80" data-bind="bonusHeadline">Weekly Card ₹660 + Invite & Earn ₹1,500!</div>
+                                </div>
+                            </div>
+
+                            <!-- Quick Promo Pills -->
+                            <div class="grid grid-cols-2 gap-3 text-center">
+                                <div class="p-3 rounded-xl bg-amber-400/10 border border-amber-400/25">
+                                    <div class="text-[11px] text-amber-200 uppercase">Joining Fee</div>
+                                    <div class="font-royal font-black text-xl text-amber-300" data-bind="joiningFee">₹400</div>
+                                </div>
+                                <div class="p-3 rounded-xl bg-emerald-500/15 border border-emerald-400/30">
+                                    <div class="text-[11px] text-emerald-200 uppercase">Refer & Earn</div>
+                                    <div class="font-royal font-black text-xl text-emerald-300">₹1,500</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. EXCLUSIVE PROMOTIONAL OFFERS -->
+        <section id="offers" class="py-14 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="text-center max-w-2xl mx-auto mb-10">
+                <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Exclusive Rewards</span>
+                <h2 class="font-royal font-black text-3xl sm:text-4xl text-gold-gradient mt-1">Mega Cash Bonuses &amp; Offers</h2>
+                <p class="text-sm text-amber-100/75 mt-2">Tap any offer below to download the app and claim your rewards instantly.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+                <!-- Offer 1: Joining Fee -->
+                <a href="https://www.earntp.com/m/4it7" target="_blank" rel="noopener noreferrer" data-download-trigger
+                    class="gold-border-card rounded-2xl p-6 transition-all hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-amber-400/20 border border-amber-400/40 flex items-center justify-center text-2xl mb-4">🎟️</div>
+                        <h3 class="font-royal font-bold text-lg text-amber-300 mb-1">VIP Joining Entry</h3>
+                        <div class="font-royal font-black text-3xl text-white mb-2" data-bind="joiningFee">₹400</div>
+                        <p class="text-xs text-amber-100/75 leading-relaxed">Join with ₹400 to unlock high-stakes tables, instant cash tournaments &amp; unlimited daily winnings.</p>
+                    </div>
+                    <div class="mt-4 text-xs font-bold text-emerald-400 flex items-center gap-1">Claim Now →</div>
+                </a>
+
+                <!-- Offer 2: Weekly Card -->
+                <a href="https://www.earntp.com/m/4it7" target="_blank" rel="noopener noreferrer" data-download-trigger
+                    class="gold-border-card rounded-2xl p-6 transition-all hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-purple-500/25 border border-purple-400/40 flex items-center justify-center text-2xl mb-4">💳</div>
+                        <h3 class="font-royal font-bold text-lg text-amber-300 mb-1">Weekly Card</h3>
+                        <div class="font-royal font-black text-3xl text-white mb-2">₹660</div>
+                        <p class="text-xs text-amber-100/75 leading-relaxed">Get <strong class="text-amber-200">₹100 Instant</strong> + <strong class="text-amber-200">₹80 Daily</strong> for 7 days straight directly in your game wallet.</p>
+                    </div>
+                    <div class="mt-4 text-xs font-bold text-emerald-400 flex items-center gap-1">Activate Card →</div>
+                </a>
+
+                <!-- Offer 3: Invite & Earn -->
+                <a href="https://www.earntp.com/m/4it7" target="_blank" rel="noopener noreferrer" data-download-trigger
+                    class="gold-border-card rounded-2xl p-6 transition-all hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-emerald-500/20 border border-emerald-400/40 flex items-center justify-center text-2xl mb-4">🤝</div>
+                        <h3 class="font-royal font-bold text-lg text-amber-300 mb-1">Invite &amp; Earn</h3>
+                        <div class="font-royal font-black text-3xl text-white mb-2">₹1,500</div>
+                        <p class="text-xs text-amber-100/75 leading-relaxed">Refer your friends via WhatsApp or Facebook and earn up to ₹1,500 cash bonus per friend!</p>
+                    </div>
+                    <div class="mt-4 text-xs font-bold text-emerald-400 flex items-center gap-1">Start Referring →</div>
+                </a>
+
+                <!-- Offer 4: VIP Gift & Jackpot -->
+                <a href="https://www.earntp.com/m/4it7" target="_blank" rel="noopener noreferrer" data-download-trigger
+                    class="gold-border-card rounded-2xl p-6 transition-all hover:-translate-y-1 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-rose-500/20 border border-rose-400/40 flex items-center justify-center text-2xl mb-4">🎰</div>
+                        <h3 class="font-royal font-bold text-lg text-amber-300 mb-1">VIP Gifts &amp; Jackpot</h3>
+                        <div class="font-royal font-black text-3xl text-white mb-2">DAILY</div>
+                        <p class="text-xs text-amber-100/75 leading-relaxed">Spin the Lucky 3Patti Jackpot, collect Free Cash bonuses &amp; unlock VIP daily gift boxes.</p>
+                    </div>
+                    <div class="mt-4 text-xs font-bold text-emerald-400 flex items-center gap-1">Open Gifts →</div>
+                </a>
+            </div>
+        </section>
+
+        <!-- 5. POPULAR GAMES GRID -->
+        <section id="games" class="py-14 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-widest text-amber-400">20+ Exciting Games</span>
+                    <h2 class="font-royal font-black text-3xl sm:text-4xl text-gold-gradient mt-1">Popular Real Cash Games</h2>
+                </div>
+                <a href="https://www.earntp.com/m/4it7" target="_blank" rel="noopener noreferrer" data-download-trigger
+                    class="inline-flex items-center gap-2 text-sm font-bold text-emerald-400 hover:text-emerald-300">
+                    Download App to Play All Games →
+                </a>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
+                <!-- Game Cards -->
+                <a href="https://www.earntp.com/m/4it7" target="_blank" rel="noopener noreferrer" data-download-trigger class="gold-border-card rounded-2xl p-4 text-center hover:-translate-y-1 transition-all relative overflow-hidden group">
+                    <span class="absolute top-2 right-2 px-2 py-0.5 text-[10px] font-black bg-rose-600 text-white rounded-md">HOT</span>
+                    <div class="text-4xl mb-2 group-hover:scale-110 transition-transform">🃏</div>
+                    <div class="font-bold text-sm text-white">Teen Patti</div>
+                    <div class="text-[11px] text-amber-300/80 mt-0.5">Classic 3 Patti</div>
+                </a>
+
+                <a href="https://www.earntp.com/m/4it7" target="_blank" rel="noopener noreferrer" data-download-trigger class="gold-border-card rounded-2xl p-4 text-center hover:-translate-y-1 transition-all relative overflow-hidden group">
+                    <span class="absolute top-2 right-2 px-2 py-0.5 text-[10px] font-black bg-rose-600 text-white rounded-md">HOT</span>
+                    <div class="text-4xl mb-2 group-hover:scale-110 transition-transform">🐉</div>
+                    <div class="font-bold text-sm text-white">Dragon vs Tiger</div>
+                    <div class="text-[11px] text-amber-300/80 mt-0.5">Fast 2x Cash</div>
+                </a>
+
+                <a href="https://www.earntp.com/m/4it7" target="_blank" rel="noopener noreferrer" data-download-trigger class="gold-border-card rounded-2xl p-4 text-center hover:-translate-y-1 transition-all relative overflow-hidden group">
+                    <span class="absolute top-2 right-2 px-2 py-0.5 text-[10px] font-black bg-rose-600 text-white rounded-md">HOT</span>
+                    <div class="text-4xl mb-2 group-hover:scale-110 transition-transform">💎</div>
+                    <div class="font-bold text-sm text-white">Fortune Gems</div>
+                    <div class="text-[11px] text-amber-300/80 mt-0.5">Mega Multiplier</div>
+                </a>
+
+                <a href="https://www.earntp.com/m/4it7" target="_blank" rel="noopener noreferrer" data-download-trigger class="gold-border-card rounded-2xl p-4 text-center hover:-translate-y-1 transition-all relative overflow-hidden group">
+                    <div class="text-4xl mb-2 group-hover:scale-110 transition-transform">♠️</div>
+                    <div class="font-bold text-sm text-white">Point Rummy</div>
+                    <div class="text-[11px] text-amber-300/80 mt-0.5">Skill Card Game</div>
+                </a>
+
+                <a href="https://www.earntp.com/m/4it7" target="_blank" rel="noopener noreferrer" data-download-trigger class="gold-border-card rounded-2xl p-4 text-center hover:-translate-y-1 transition-all relative overflow-hidden group">
+                    <span class="absolute top-2 right-2 px-2 py-0.5 text-[10px] font-black bg-rose-600 text-white rounded-md">HOT</span>
+                    <div class="text-4xl mb-2 group-hover:scale-110 transition-transform">🏎️</div>
+                    <div class="font-bold text-sm text-white">Car Roulette</div>
+                    <div class="text-[11px] text-amber-300/80 mt-0.5">Up to 40x Win</div>
+                </a>
+
+                <a href="https://www.earntp.com/m/4it7" target="_blank" rel="noopener noreferrer" data-download-trigger class="gold-border-card rounded-2xl p-4 text-center hover:-translate-y-1 transition-all relative overflow-hidden group">
+                    <div class="text-4xl mb-2 group-hover:scale-110 transition-transform">🪷</div>
+                    <div class="font-bold text-sm text-white">Lakshmi's Grace</div>
+                    <div class="text-[11px] text-amber-300/80 mt-0.5">Divine Jackpot</div>
+                </a>
+
+                <a href="https://www.earntp.com/m/4it7" target="_blank" rel="noopener noreferrer" data-download-trigger class="gold-border-card rounded-2xl p-4 text-center hover:-translate-y-1 transition-all relative overflow-hidden group">
+                    <span class="absolute top-2 right-2 px-2 py-0.5 text-[10px] font-black bg-emerald-600 text-white rounded-md">NEW</span>
+                    <div class="text-4xl mb-2 group-hover:scale-110 transition-transform">🐙</div>
+                    <div class="font-bold text-sm text-white">Power of Kraken</div>
+                    <div class="text-[11px] text-amber-300/80 mt-0.5">Ocean Slots</div>
+                </a>
+
+                <a href="https://www.earntp.com/m/4it7" target="_blank" rel="noopener noreferrer" data-download-trigger class="gold-border-card rounded-2xl p-4 text-center hover:-translate-y-1 transition-all relative overflow-hidden group">
+                    <span class="absolute top-2 right-2 px-2 py-0.5 text-[10px] font-black bg-rose-600 text-white rounded-md">HOT</span>
+                    <div class="text-4xl mb-2 group-hover:scale-110 transition-transform">🐱</div>
+                    <div class="font-bold text-sm text-white">Explorer Slots</div>
+                    <div class="text-[11px] text-amber-300/80 mt-0.5">Treasure Spins</div>
+                </a>
+
+                <a href="https://www.earntp.com/m/4it7" target="_blank" rel="noopener noreferrer" data-download-trigger class="gold-border-card rounded-2xl p-4 text-center hover:-translate-y-1 transition-all relative overflow-hidden group">
+                    <div class="text-4xl mb-2 group-hover:scale-110 transition-transform">⚡</div>
+                    <div class="font-bold text-sm text-white">Gates of Olympus</div>
+                    <div class="text-[11px] text-amber-300/80 mt-0.5">Zeus Bonus</div>
+                </a>
+
+                <a href="https://www.earntp.com/m/4it7" target="_blank" rel="noopener noreferrer" data-download-trigger class="gold-border-card rounded-2xl p-4 text-center hover:-translate-y-1 transition-all relative overflow-hidden group">
+                    <span class="absolute top-2 right-2 px-2 py-0.5 text-[10px] font-black bg-rose-600 text-white rounded-md">HOT</span>
+                    <div class="text-4xl mb-2 group-hover:scale-110 transition-transform">🏏</div>
+                    <div class="font-bold text-sm text-white">Cricket Heroes</div>
+                    <div class="text-[11px] text-amber-300/80 mt-0.5">Hit &amp; Win Cash</div>
+                </a>
+            </div>
+        </section>
+
+        <!-- 6. HOW TO START IN 3 EASY STEPS -->
+        <section id="how-to-play" class="py-14 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="gold-border-card rounded-3xl p-8 sm:p-10">
+                <div class="text-center max-w-2xl mx-auto mb-10">
+                    <span class="text-xs font-bold uppercase tracking-widest text-amber-400">Quick Start Guide</span>
+                    <h2 class="font-royal font-black text-3xl sm:text-4xl text-gold-gradient mt-1">Start Winning in 3 Simple Steps</h2>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="p-6 rounded-2xl bg-black/30 border border-amber-400/20 text-center">
+                        <div class="w-12 h-12 mx-auto rounded-full bg-gradient-to-br from-amber-300 to-amber-600 text-burgundy font-royal font-black text-xl flex items-center justify-center mb-4">1</div>
+                        <h3 class="font-bold text-lg text-white mb-2">Download Official APK</h3>
+                        <p class="text-xs sm:text-sm text-amber-100/75">Tap the green Download button to get the official Teen Patti Master Android app safely.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-black/30 border border-amber-400/20 text-center">
+                        <div class="w-12 h-12 mx-auto rounded-full bg-gradient-to-br from-amber-300 to-amber-600 text-burgundy font-royal font-black text-xl flex items-center justify-center mb-4">2</div>
+                        <h3 class="font-bold text-lg text-white mb-2">Register &amp; Join (₹400)</h3>
+                        <p class="text-xs sm:text-sm text-amber-100/75">Sign up with your mobile number, pay the ₹400 joining fee &amp; unlock VIP cash tables.</p>
+                    </div>
+                    <div class="p-6 rounded-2xl bg-black/30 border border-amber-400/20 text-center">
+                        <div class="w-12 h-12 mx-auto rounded-full bg-gradient-to-br from-amber-300 to-amber-600 text-burgundy font-royal font-black text-xl flex items-center justify-center mb-4">3</div>
+                        <h3 class="font-bold text-lg text-white mb-2">Play &amp; Withdraw via UPI</h3>
+                        <p class="text-xs sm:text-sm text-amber-100/75">Win unlimited real cash and transfer your winnings instantly to PhonePe, GPay, Paytm or Bank.</p>
+                    </div>
+                </div>
+
+                <div class="mt-8 text-center">
+                    <a href="https://www.earntp.com/m/4it7" target="_blank" rel="noopener noreferrer" data-download-trigger
+                        class="inline-flex items-center justify-center gap-2 px-8 py-4 rounded-2xl bg-gradient-to-r from-emerald-500 to-green-600 text-white font-extrabold text-base sm:text-lg shadow-emerald-glow hover:scale-[1.02] transition-all">
+                        ⚡ DOWNLOAD TEEN PATTI MASTER NOW
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. INSTANT WITHDRAWAL & TRUST FEATURES -->
+        <section id="features" class="py-12 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+                <div class="gold-border-card rounded-2xl p-6 flex items-start gap-4">
+                    <div class="text-3xl">🏦</div>
+                    <div>
+                        <h3 class="font-bold text-base text-amber-300 mb-1">24/7 Instant UPI &amp; Bank Payout</h3>
+                        <p class="text-xs text-amber-100/75 leading-relaxed">Withdraw your winnings anytime directly to your UPI ID or Bank Account in seconds with zero hassle.</p>
+                    </div>
+                </div>
+                <div class="gold-border-card rounded-2xl p-6 flex items-start gap-4">
+                    <div class="text-3xl">🔒</div>
+                    <div>
+                        <h3 class="font-bold text-base text-amber-300 mb-1">100% Fair Play &amp; Secure</h3>
+                        <p class="text-xs text-amber-100/75 leading-relaxed">Protected with encrypted payments and certified fair-play algorithms for real players only.</p>
+                    </div>
+                </div>
+                <div class="gold-border-card rounded-2xl p-6 flex items-start gap-4">
+                    <div class="text-3xl">🎧</div>
+                    <div>
+                        <h3 class="font-bold text-base text-amber-300 mb-1">24x7 Customer Support</h3>
+                        <p class="text-xs text-amber-100/75 leading-relaxed">Dedicated in-app live support team ready to assist you with deposits, withdrawals, or bonuses.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 8. FOOTER -->
+    <footer class="relative z-10 border-t border-amber-400/20 bg-black/50 mt-10 py-8 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto text-center space-y-3">
+            <div class="font-royal font-bold text-lg text-gold-gradient" data-bind="gameTitle">Teen Patti Master</div>
+            <p class="text-xs text-amber-200/60 max-w-2xl mx-auto leading-relaxed">
+                Disclaimer: This game involves an element of financial risk and may be addictive. Please play responsibly and at your own risk. Only for players aged 18+ years. Not available in restricted states where online real-money gaming is prohibited by law.
+            </p>
+            <div class="text-[11px] text-amber-200/40">© 2026 Teen Patti Master Promo. All rights reserved.</div>
+        </div>
+    </footer>
+
+    <!-- 9. MOBILE STICKY BOTTOM DOWNLOAD BAR -->
+    <div class="fixed bottom-0 inset-x-0 z-50 md:hidden bg-burgundy/95 backdrop-blur-lg border-t border-amber-400/35 px-4 py-3 flex items-center justify-between gap-3">
+        <div class="flex items-center gap-2.5 min-w-0">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-amber-300 to-amber-600 flex items-center justify-center text-burgundy font-black text-lg shrink-0">♠</div>
+            <div class="truncate">
+                <div class="font-royal font-bold text-sm text-amber-200 truncate" data-bind="gameTitle">Teen Patti Master</div>
+                <div class="text-[11px] text-emerald-300 font-semibold">Joining Fee: <span data-bind="joiningFee">₹400</span> • Win Cash</div>
+            </div>
+        </div>
+        <a href="https://www.earntp.com/m/4it7" target="_blank" rel="noopener noreferrer" data-download-trigger
+            class="shrink-0 px-4 py-2.5 rounded-xl bg-gradient-to-r from-emerald-500 to-green-600 text-white font-extrabold text-xs tracking-wide shadow-emerald-glow">
+            DOWNLOAD
+        </a>
+    </div>
+
+    <!-- 10. CUSTOMIZE LINK MODAL -->
+    <div id="setupModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+        <div class="w-full max-w-md rounded-2xl gold-border-card p-6 shadow-gold-glow">
+            <div class="flex items-center justify-between mb-4">
+                <h3 class="font-royal font-bold text-lg text-amber-300">Customize Promo Link</h3>
+                <button id="closeSetupBtn" type="button" class="text-amber-200/70 hover:text-white text-xl leading-none cursor-pointer">&times;</button>
+            </div>
+            <form id="setupForm" class="space-y-4 text-sm">
+                <div>
+                    <label class="block text-xs font-semibold text-amber-200 mb-1">Download URL</label>
+                    <input id="inputUrl" type="url" required placeholder="https://www.earntp.com/m/4it7"
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-black/40 border border-amber-400/30 text-white focus:outline-none focus:border-amber-400">
+                </div>
+                <div class="grid grid-cols-2 gap-3">
+                    <div>
+                        <label class="block text-xs font-semibold text-amber-200 mb-1">Game Title</label>
+                        <input id="inputTitle" type="text" required
+                            class="w-full px-3.5 py-2.5 rounded-xl bg-black/40 border border-amber-400/30 text-white focus:outline-none focus:border-amber-400">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold text-amber-200 mb-1">Joining Fee</label>
+                        <input id="inputFee" type="text" required
+                            class="w-full px-3.5 py-2.5 rounded-xl bg-black/40 border border-amber-400/30 text-white focus:outline-none focus:border-amber-400">
+                    </div>
+                </div>
+                <div class="flex justify-end gap-2 pt-2">
+                    <button id="cancelSetupBtn" type="button" class="px-4 py-2 rounded-xl bg-white/10 text-amber-100 text-xs font-semibold hover:bg-white/15 cursor-pointer">Cancel</button>
+                    <button type="submit" class="px-5 py-2 rounded-xl bg-gradient-to-r from-emerald-500 to-green-600 text-white text-xs font-bold shadow-emerald-glow cursor-pointer">Save &amp; Apply</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        const DEFAULT_CONFIG = {
+            downloadUrl: 'https://www.earntp.com/m/4it7',
+            gameTitle: 'Teen Patti Master',
+            joiningFee: '₹400'
+        };
+
+        function loadConfig() {
+            try {
+                const saved = localStorage.getItem('tpmPromoConfig');
+                return saved ? { ...DEFAULT_CONFIG, ...JSON.parse(saved) } : { ...DEFAULT_CONFIG };
+            } catch (e) {
+                return { ...DEFAULT_CONFIG };
+            }
+        }
+
+        function applyConfig(cfg) {
+            document.querySelectorAll('[data-bind="gameTitle"]').forEach(el => el.textContent = cfg.gameTitle);
+            document.querySelectorAll('[data-bind="joiningFee"]').forEach(el => el.textContent = cfg.joiningFee);
+            document.querySelectorAll('[data-download-trigger]').forEach(el => {
+                if (el.tagName === 'A') el.href = cfg.downloadUrl;
+            });
+            document.title = `${cfg.gameTitle} — Play & Win Unlimited Cash!`;
+        }
+
+        const config = loadConfig();
+        applyConfig(config);
+
+        const modal = document.getElementById('setupModal');
+        const openBtn = document.getElementById('openSetupBtn');
+        const closeBtn = document.getElementById('closeSetupBtn');
+        const cancelBtn = document.getElementById('cancelSetupBtn');
+        const form = document.getElementById('setupForm');
+
+        function openModal() {
+            const current = loadConfig();
+            document.getElementById('inputUrl').value = current.downloadUrl;
+            document.getElementById('inputTitle').value = current.gameTitle;
+            document.getElementById('inputFee').value = current.joiningFee;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        openBtn.addEventListener('click', openModal);
+        closeBtn.addEventListener('click', closeModal);
+        cancelBtn.addEventListener('click', closeModal);
+        modal.addEventListener('click', (e) => { if (e.target === modal) closeModal(); });
+
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const updated = {
+                downloadUrl: document.getElementById('inputUrl').value.trim() || DEFAULT_CONFIG.downloadUrl,
+                gameTitle: document.getElementById('inputTitle').value.trim() || DEFAULT_CONFIG.gameTitle,
+                joiningFee: document.getElementById('inputFee').value.trim() || DEFAULT_CONFIG.joiningFee
+            };
+            try { localStorage.setItem('tpmPromoConfig', JSON.stringify(updated)); } catch (err) {}
+            applyConfig(updated);
+            closeModal();
+        });
+
+        // Subtle live player counter fluctuation
+        const livePlayersEl = document.getElementById('livePlayers');
+        let players = 64280;
+        setInterval(() => {
+            players += Math.floor(Math.random() * 19) - 8;
+            if (livePlayersEl) livePlayersEl.textContent = players.toLocaleString('en-IN');
+        }, 3500);
+    </script>
+</body>
+</html>
